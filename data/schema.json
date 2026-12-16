@@ -1,0 +1,30 @@
+{
+  "repo": "mobile-games-ios-android-ratings",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "ratings.parquet",
+      "rows": 101,
+      "bytes": 3097,
+      "columns": [
+        {
+          "column": "Game Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Developer",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Genre",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Rating",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 101
+    }
+  ]
+}
